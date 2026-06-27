@@ -1,0 +1,24 @@
+[20-Jul-2025 05:29:28 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveList.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveList.php on line 10
+[20-Jul-2025 05:29:29 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveTable.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveTable.php on line 12
+[20-Jul-2025 05:29:29 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/ShowOrders.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/ShowOrders.php on line 7
+[20-Jul-2025 05:29:57 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveList.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveList.php on line 10
+[20-Jul-2025 05:29:57 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveTable.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/DeliveryExecutiveTable.php on line 12
+[20-Jul-2025 05:29:58 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/ShowOrders.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/DeliveryExecutive/ShowOrders.php on line 7

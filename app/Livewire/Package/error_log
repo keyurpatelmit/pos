@@ -1,0 +1,44 @@
+[20-Jul-2025 05:30:01 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php on line 9
+[20-Jul-2025 05:30:02 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php on line 13
+[20-Jul-2025 05:30:41 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php on line 9
+[20-Jul-2025 05:30:41 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php on line 13
+[05-Aug-2025 20:51:17 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php on line 9
+[05-Aug-2025 20:58:41 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php on line 13
+[10-Aug-2025 18:22:06 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php on line 13
+[10-Aug-2025 18:25:46 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php on line 9
+[10-Aug-2025 18:35:54 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php on line 13
+[10-Aug-2025 18:42:07 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageList.php on line 9
+[10-Aug-2025 18:43:44 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Package/PackageTable.php on line 13

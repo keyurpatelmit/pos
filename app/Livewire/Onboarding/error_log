@@ -1,0 +1,8 @@
+[20-Jul-2025 05:29:58 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Onboarding/OnboardingSteps.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Onboarding/OnboardingSteps.php on line 9
+[20-Jul-2025 05:30:37 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Onboarding/OnboardingSteps.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Onboarding/OnboardingSteps.php on line 9

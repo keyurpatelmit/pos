@@ -1,0 +1,24 @@
+[20-Jul-2025 05:30:10 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/AssignTable.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/AssignTable.php on line 10
+[20-Jul-2025 05:30:10 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/ReservationCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/ReservationCard.php on line 8
+[20-Jul-2025 05:30:10 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/Reservations.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/Reservations.php on line 10
+[20-Jul-2025 05:30:54 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/AssignTable.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/AssignTable.php on line 10
+[20-Jul-2025 05:30:56 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/ReservationCard.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/ReservationCard.php on line 8
+[20-Jul-2025 05:30:56 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/Reservations.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Reservations/Reservations.php on line 10

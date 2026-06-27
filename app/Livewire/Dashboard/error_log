@@ -1,0 +1,128 @@
+[20-Jul-2025 05:29:21 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/ActiveWaiterRequests.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/ActiveWaiterRequests.php on line 9
+[20-Jul-2025 05:29:22 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/AverageDailyEarning.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/AverageDailyEarning.php on line 9
+[20-Jul-2025 05:29:22 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/RestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/RestaurantCount.php on line 8
+[20-Jul-2025 05:29:23 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayCustomerCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayCustomerCount.php on line 8
+[20-Jul-2025 05:29:23 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayEarnings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayEarnings.php on line 8
+[20-Jul-2025 05:29:23 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayMenuItemEarnings.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayMenuItemEarnings.php on line 9
+[20-Jul-2025 05:29:24 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderCount.php on line 8
+[20-Jul-2025 05:29:24 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderList.php on line 8
+[20-Jul-2025 05:29:25 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrders.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrders.php on line 10
+[20-Jul-2025 05:29:25 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayPaymentMethodEarnings.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayPaymentMethodEarnings.php on line 9
+[20-Jul-2025 05:29:25 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayReservations.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayReservations.php on line 8
+[20-Jul-2025 05:29:26 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayTableEarnings.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayTableEarnings.php on line 9
+[20-Jul-2025 05:29:26 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalFreeRestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalFreeRestaurantCount.php on line 8
+[20-Jul-2025 05:29:27 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalPaidRestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalPaidRestaurantCount.php on line 8
+[20-Jul-2025 05:29:27 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalRestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalRestaurantCount.php on line 8
+[20-Jul-2025 05:29:28 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/WeeklySalesChart.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/WeeklySalesChart.php on line 9
+[20-Jul-2025 05:29:46 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/ActiveWaiterRequests.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/ActiveWaiterRequests.php on line 9
+[20-Jul-2025 05:29:46 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/AverageDailyEarning.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/AverageDailyEarning.php on line 9
+[20-Jul-2025 05:29:47 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/RestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/RestaurantCount.php on line 8
+[20-Jul-2025 05:29:48 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayCustomerCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayCustomerCount.php on line 8
+[20-Jul-2025 05:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayEarnings.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayEarnings.php on line 8
+[20-Jul-2025 05:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayMenuItemEarnings.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayMenuItemEarnings.php on line 9
+[20-Jul-2025 05:29:50 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderCount.php on line 8
+[20-Jul-2025 05:29:51 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderList.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrderList.php on line 8
+[20-Jul-2025 05:29:52 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrders.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayOrders.php on line 10
+[20-Jul-2025 05:29:52 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayPaymentMethodEarnings.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayPaymentMethodEarnings.php on line 9
+[20-Jul-2025 05:29:53 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayReservations.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayReservations.php on line 8
+[20-Jul-2025 05:29:54 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayTableEarnings.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TodayTableEarnings.php on line 9
+[20-Jul-2025 05:29:54 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalFreeRestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalFreeRestaurantCount.php on line 8
+[20-Jul-2025 05:29:55 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalPaidRestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalPaidRestaurantCount.php on line 8
+[20-Jul-2025 05:29:55 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalRestaurantCount.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/TotalRestaurantCount.php on line 8
+[20-Jul-2025 05:29:56 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/WeeklySalesChart.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Livewire/Dashboard/WeeklySalesChart.php on line 9

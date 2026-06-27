@@ -1,0 +1,24 @@
+[20-Jul-2025 05:29:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/RazorpayWebhookController.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/RazorpayWebhookController.php on line 21
+[20-Jul-2025 05:29:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/StripeWebhookController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/StripeWebhookController.php on line 20
+[20-Jul-2025 05:29:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/RazorpayWebhookController.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/RazorpayWebhookController.php on line 21
+[20-Jul-2025 05:29:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/StripeWebhookController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/StripeWebhookController.php on line 20
+[06-Aug-2025 17:00:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/RazorpayWebhookController.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/RazorpayWebhookController.php on line 21
+[06-Aug-2025 17:25:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/StripeWebhookController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperAdmin/StripeWebhookController.php on line 20

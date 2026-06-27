@@ -1,0 +1,16 @@
+[20-Jul-2025 05:31:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php on line 15
+[20-Jul-2025 05:33:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php on line 15
+[03-Aug-2025 07:25:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php on line 15
+[07-Aug-2025 14:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Factory" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/database/factories/UserFactory.php on line 15

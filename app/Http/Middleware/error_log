@@ -1,0 +1,6 @@
+[20-Jul-2025 05:29:03 UTC] PHP Fatal error:  Trait "Froiden\Envato\Traits\AppBoot" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Middleware/DisableFrontend.php on line 11
+[20-Jul-2025 05:29:20 UTC] PHP Fatal error:  Trait "Froiden\Envato\Traits\AppBoot" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Middleware/DisableFrontend.php on line 11
+[05-Aug-2025 20:31:28 UTC] PHP Fatal error:  Trait "Froiden\Envato\Traits\AppBoot" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Middleware/DisableFrontend.php on line 11
+[06-Aug-2025 20:49:50 UTC] PHP Fatal error:  Trait "Froiden\Envato\Traits\AppBoot" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Middleware/DisableFrontend.php on line 11
+[06-Aug-2025 20:58:09 UTC] PHP Fatal error:  Trait "Froiden\Envato\Traits\AppBoot" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Middleware/DisableFrontend.php on line 11
+[06-Aug-2025 21:11:42 UTC] PHP Fatal error:  Trait "Froiden\Envato\Traits\AppBoot" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Middleware/DisableFrontend.php on line 11

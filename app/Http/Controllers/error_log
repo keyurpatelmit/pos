@@ -1,0 +1,352 @@
+[20-Jul-2025 05:28:48 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/AreaController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/AreaController.php on line 7
+[20-Jul-2025 05:28:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php on line 13
+[20-Jul-2025 05:28:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomerController.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomerController.php on line 5
+[20-Jul-2025 05:28:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomModuleController.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomModuleController.php on line 19
+[20-Jul-2025 05:28:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DashboardController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DashboardController.php on line 9
+[20-Jul-2025 05:28:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php on line 9
+[20-Jul-2025 05:28:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php on line 14
+[20-Jul-2025 05:28:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/HomeController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/HomeController.php on line 13
+[20-Jul-2025 05:28:53 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemCategoryController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemCategoryController.php on line 7
+[20-Jul-2025 05:28:53 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemModifierController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemModifierController.php on line 7
+[20-Jul-2025 05:28:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/KotController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/KotController.php on line 9
+[20-Jul-2025 05:28:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php on line 8
+[20-Jul-2025 05:28:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuCategoryController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuCategoryController.php on line 7
+[20-Jul-2025 05:28:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuController.php on line 7
+[20-Jul-2025 05:28:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php on line 8
+[20-Jul-2025 05:28:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php on line 7
+[20-Jul-2025 05:28:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OnboardingStepController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OnboardingStepController.php on line 7
+[20-Jul-2025 05:28:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OrderController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OrderController.php on line 11
+[20-Jul-2025 05:28:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PackageController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PackageController.php on line 8
+[20-Jul-2025 05:28:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PosController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PosController.php on line 7
+[20-Jul-2025 05:28:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ReservationController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ReservationController.php on line 7
+[20-Jul-2025 05:28:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php on line 7
+[20-Jul-2025 05:28:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php on line 7
+[20-Jul-2025 05:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/AreaController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/AreaController.php on line 7
+[20-Jul-2025 05:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php on line 7
+[20-Jul-2025 05:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php on line 13
+[20-Jul-2025 05:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ShopController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ShopController.php on line 10
+[20-Jul-2025 05:29:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StaffController.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StaffController.php on line 6
+[20-Jul-2025 05:29:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomerController.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomerController.php on line 5
+[20-Jul-2025 05:29:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php on line 23
+[20-Jul-2025 05:29:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php on line 7
+[20-Jul-2025 05:29:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomModuleController.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/CustomModuleController.php on line 19
+[20-Jul-2025 05:29:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/TableController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/TableController.php on line 7
+[20-Jul-2025 05:29:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DashboardController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DashboardController.php on line 9
+[20-Jul-2025 05:29:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php on line 7
+[20-Jul-2025 05:29:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php on line 9
+[20-Jul-2025 05:29:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php on line 14
+[20-Jul-2025 05:29:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/HomeController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/HomeController.php on line 13
+[20-Jul-2025 05:29:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemCategoryController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemCategoryController.php on line 7
+[20-Jul-2025 05:29:05 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemModifierController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ItemModifierController.php on line 7
+[20-Jul-2025 05:29:05 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/KotController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/KotController.php on line 9
+[20-Jul-2025 05:29:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php on line 8
+[20-Jul-2025 05:29:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuCategoryController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuCategoryController.php on line 7
+[20-Jul-2025 05:29:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuController.php on line 7
+[20-Jul-2025 05:29:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php on line 8
+[20-Jul-2025 05:29:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php on line 7
+[20-Jul-2025 05:29:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OnboardingStepController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OnboardingStepController.php on line 7
+[20-Jul-2025 05:29:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OrderController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OrderController.php on line 11
+[20-Jul-2025 05:29:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PackageController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PackageController.php on line 8
+[20-Jul-2025 05:29:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PosController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PosController.php on line 7
+[20-Jul-2025 05:29:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ReservationController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ReservationController.php on line 7
+[20-Jul-2025 05:29:12 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php on line 7
+[20-Jul-2025 05:29:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php on line 7
+[20-Jul-2025 05:29:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php on line 7
+[20-Jul-2025 05:29:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ShopController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ShopController.php on line 10
+[20-Jul-2025 05:29:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StaffController.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StaffController.php on line 6
+[20-Jul-2025 05:29:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php on line 23
+[20-Jul-2025 05:29:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php on line 7
+[20-Jul-2025 05:29:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/TableController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/TableController.php on line 7
+[20-Jul-2025 05:29:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php on line 7
+[05-Aug-2025 20:49:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php on line 7
+[05-Aug-2025 20:52:20 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php on line 9
+[05-Aug-2025 20:54:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php on line 7
+[05-Aug-2025 20:57:35 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php on line 7
+[05-Aug-2025 21:35:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php on line 8
+[05-Aug-2025 22:14:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php on line 14
+[05-Aug-2025 22:17:12 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php on line 7
+[05-Aug-2025 22:19:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php on line 7
+[05-Aug-2025 22:24:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php on line 7
+[05-Aug-2025 22:32:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ReservationController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ReservationController.php on line 7
+[06-Aug-2025 03:40:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php on line 8
+[06-Aug-2025 03:41:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PackageController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/PackageController.php on line 8
+[06-Aug-2025 03:53:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DashboardController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DashboardController.php on line 9
+[06-Aug-2025 05:10:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php on line 23
+[06-Aug-2025 05:25:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php on line 13
+[10-Aug-2025 09:27:12 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/GlobalSettingController.php on line 14
+[10-Aug-2025 09:27:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/ModifierGroupController.php on line 7
+[10-Aug-2025 09:29:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/SuperadminSettingController.php on line 7
+[10-Aug-2025 09:30:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantSettingController.php on line 7
+[10-Aug-2025 09:31:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/DeliveryExecutiveController.php on line 9
+[10-Aug-2025 09:32:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/WaiterRequestController.php on line 7
+[10-Aug-2025 09:33:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantPaymentController.php on line 7
+[10-Aug-2025 09:34:42 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/LandingSiteController.php on line 8
+[10-Aug-2025 09:36:44 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/StripeController.php on line 23
+[10-Aug-2025 09:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/MenuItemController.php on line 8
+[10-Aug-2025 09:39:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/RestaurantController.php on line 7
+[10-Aug-2025 09:40:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/BillingController.php on line 13
+[10-Aug-2025 09:42:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OrderController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Http/Controllers/OrderController.php on line 11

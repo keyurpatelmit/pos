@@ -1,0 +1,36 @@
+[20-Jul-2025 05:31:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[20-Jul-2025 05:33:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[01-Aug-2025 19:14:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[02-Aug-2025 00:18:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[02-Aug-2025 00:28:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[03-Aug-2025 22:34:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[04-Aug-2025 03:45:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[04-Aug-2025 03:54:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7
+[04-Aug-2025 04:08:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/bootstrap/app.php on line 7

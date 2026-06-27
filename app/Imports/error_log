@@ -1,0 +1,12 @@
+[20-Jul-2025 05:29:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\ToModel" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Imports/CustomerImport.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Imports/CustomerImport.php on line 11
+[20-Jul-2025 05:29:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\ToModel" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Imports/CustomerImport.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Imports/CustomerImport.php on line 11
+[05-Aug-2025 21:20:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\ToModel" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Imports/CustomerImport.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Imports/CustomerImport.php on line 11

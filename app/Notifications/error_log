@@ -1,0 +1,300 @@
+[20-Jul-2025 05:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php on line 16
+[20-Jul-2025 05:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php on line 7
+[20-Jul-2025 05:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php on line 12
+[20-Jul-2025 05:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php on line 12
+[20-Jul-2025 05:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php on line 8
+[20-Jul-2025 05:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php on line 12
+[20-Jul-2025 05:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php on line 10
+[20-Jul-2025 05:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php on line 10
+[20-Jul-2025 05:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php on line 8
+[20-Jul-2025 05:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php on line 12
+[20-Jul-2025 05:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php on line 10
+[20-Jul-2025 05:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php on line 9
+[20-Jul-2025 05:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php on line 11
+[20-Jul-2025 05:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php on line 11
+[20-Jul-2025 05:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php on line 11
+[20-Jul-2025 05:32:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php on line 16
+[20-Jul-2025 05:32:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php on line 7
+[20-Jul-2025 05:32:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php on line 12
+[20-Jul-2025 05:32:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php on line 12
+[20-Jul-2025 05:32:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php on line 8
+[20-Jul-2025 05:32:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php on line 12
+[20-Jul-2025 05:32:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php on line 10
+[20-Jul-2025 05:32:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php on line 10
+[20-Jul-2025 05:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php on line 8
+[20-Jul-2025 05:32:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php on line 12
+[20-Jul-2025 05:32:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php on line 10
+[20-Jul-2025 05:32:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php on line 9
+[20-Jul-2025 05:32:28 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php on line 11
+[20-Jul-2025 05:32:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php on line 11
+[20-Jul-2025 05:32:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php on line 11
+[05-Aug-2025 00:11:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php on line 11
+[05-Aug-2025 00:14:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php on line 12
+[05-Aug-2025 00:18:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php on line 11
+[05-Aug-2025 00:19:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php on line 12
+[05-Aug-2025 00:20:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php on line 12
+[05-Aug-2025 00:21:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php on line 8
+[05-Aug-2025 00:22:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php on line 7
+[05-Aug-2025 00:23:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php on line 10
+[05-Aug-2025 00:24:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php on line 8
+[05-Aug-2025 00:25:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php on line 12
+[05-Aug-2025 00:59:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php on line 11
+[05-Aug-2025 06:35:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php on line 10
+[05-Aug-2025 14:54:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php on line 16
+[05-Aug-2025 14:58:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php on line 9
+[05-Aug-2025 22:43:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php on line 10
+[06-Aug-2025 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php on line 11
+[06-Aug-2025 12:15:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php on line 12
+[06-Aug-2025 12:20:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php on line 11
+[06-Aug-2025 12:21:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php on line 12
+[06-Aug-2025 12:22:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php on line 8
+[06-Aug-2025 12:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php on line 12
+[06-Aug-2025 12:24:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php on line 7
+[06-Aug-2025 12:25:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php on line 8
+[06-Aug-2025 12:26:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php on line 10
+[06-Aug-2025 12:27:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php on line 10
+[06-Aug-2025 12:28:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php on line 11
+[06-Aug-2025 12:29:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php on line 12
+[06-Aug-2025 12:33:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php on line 16
+[06-Aug-2025 12:36:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php on line 10
+[06-Aug-2025 12:37:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php on line 9
+[06-Aug-2025 12:40:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewReservationForRestaurant.php on line 12
+[06-Aug-2025 12:41:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/StaffWelcomeEmail.php on line 12
+[06-Aug-2025 12:43:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewRestaurantSignup.php on line 8
+[06-Aug-2025 12:44:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExpPre.php on line 11
+[06-Aug-2025 12:45:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/WelcomeRestaurantEmail.php on line 11
+[06-Aug-2025 12:47:12 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/CustomerEmailVerify.php on line 7
+[06-Aug-2025 12:48:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantUpdatedPlan.php on line 10
+[06-Aug-2025 12:50:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SendOrderBill.php on line 8
+[06-Aug-2025 12:51:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/ReservationConfirmation.php on line 12
+[06-Aug-2025 12:52:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/NewOrderReceived.php on line 12
+[06-Aug-2025 12:53:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/BaseNotification.php on line 16
+[06-Aug-2025 12:55:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TestNotification.php on line 9
+[06-Aug-2025 12:56:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/TrialLicenseExp.php on line 11
+[06-Aug-2025 12:59:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/RestaurantPlanModificationRequest.php on line 10
+[06-Aug-2025 13:00:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Notifications\BaseNotification" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Notifications/SubscriptionExpire.php on line 10

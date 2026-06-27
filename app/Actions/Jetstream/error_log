@@ -1,0 +1,8 @@
+[20-Jul-2025 05:28:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Jetstream\Contracts\DeletesUsers" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Actions/Jetstream/DeleteUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Actions/Jetstream/DeleteUser.php on line 8
+[20-Jul-2025 05:28:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Jetstream\Contracts\DeletesUsers" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Actions/Jetstream/DeleteUser.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/Actions/Jetstream/DeleteUser.php on line 8

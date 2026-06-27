@@ -1,0 +1,16 @@
+[20-Jul-2025 05:34:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function csrf_token() in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php on line 27
+[20-Jul-2025 05:36:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function csrf_token() in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php on line 27
+[02-Aug-2025 09:27:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function csrf_token() in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php on line 27
+[04-Aug-2025 13:07:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function csrf_token() in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/resources/views/vendor/translation-manager/index.php on line 27

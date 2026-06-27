@@ -1,0 +1,188 @@
+[20-Jul-2025 05:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Alert.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Alert.php on line 9
+[20-Jul-2025 05:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php on line 8
+[20-Jul-2025 05:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php on line 10
+[20-Jul-2025 05:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/button.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/button.php on line 9
+[20-Jul-2025 05:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/buttonCancel.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/buttonCancel.php on line 9
+[20-Jul-2025 05:31:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php on line 10
+[20-Jul-2025 05:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php on line 8
+[20-Jul-2025 05:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php on line 9
+[20-Jul-2025 05:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Radio.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Radio.php on line 9
+[20-Jul-2025 05:31:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/RightDrawer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/RightDrawer.php on line 9
+[20-Jul-2025 05:31:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php on line 9
+[20-Jul-2025 05:31:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/upgradeBox.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/upgradeBox.php on line 9
+[20-Jul-2025 05:32:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Alert.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Alert.php on line 9
+[20-Jul-2025 05:32:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php on line 8
+[20-Jul-2025 05:32:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php on line 10
+[20-Jul-2025 05:32:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/button.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/button.php on line 9
+[20-Jul-2025 05:32:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/buttonCancel.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/buttonCancel.php on line 9
+[20-Jul-2025 05:32:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php on line 10
+[20-Jul-2025 05:32:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php on line 8
+[20-Jul-2025 05:32:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php on line 9
+[20-Jul-2025 05:32:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Radio.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/Radio.php on line 9
+[20-Jul-2025 05:32:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/RightDrawer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/RightDrawer.php on line 9
+[20-Jul-2025 05:32:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php on line 9
+[20-Jul-2025 05:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/upgradeBox.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/upgradeBox.php on line 9
+[05-Aug-2025 06:40:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php on line 9
+[06-Aug-2025 13:05:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php on line 9
+[06-Aug-2025 13:15:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php on line 8
+[06-Aug-2025 13:17:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php on line 8
+[06-Aug-2025 13:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php on line 10
+[06-Aug-2025 21:55:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php on line 10
+[08-Aug-2025 00:28:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php on line 8
+[08-Aug-2025 00:30:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php on line 9
+[08-Aug-2025 00:33:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php on line 9
+[08-Aug-2025 00:34:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php on line 8
+[08-Aug-2025 00:36:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php on line 10
+[08-Aug-2025 00:44:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php on line 10
+[08-Aug-2025 00:46:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php on line 9
+[08-Aug-2025 00:46:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php on line 9
+[08-Aug-2025 00:47:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php on line 8
+[08-Aug-2025 00:47:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php on line 10
+[08-Aug-2025 00:49:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php on line 8
+[08-Aug-2025 00:56:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/SidebarDropdownMenu.php on line 9
+[08-Aug-2025 01:04:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AuthLayout.php on line 10
+[08-Aug-2025 01:06:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/helpText.php on line 9
+[08-Aug-2025 01:08:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/CronMessage.php on line 10
+[08-Aug-2025 01:09:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/GuestLayout.php on line 8
+[08-Aug-2025 01:11:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/hashtagsoftware/public_html/pos.hashtagsoftware.in/app/View/Components/AppLayout.php on line 8
